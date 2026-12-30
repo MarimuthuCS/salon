@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { COPYRIGHT } from '../Credit.jsx'
 import { Link } from 'react-router-dom'
 import Icon from '../Icon'
 import { LangSwitch, useLang } from '../i18n'
@@ -295,7 +296,7 @@ export default function Website() {
 
       <footer className="w-foot">
         <div className="w-wrap">
-          <span>© {new Date().getFullYear()} Salon Manager</span>
+          <span>{COPYRIGHT} · All rights reserved</span>
           <span>{t('Built for Indian salons, parlours and spas')}</span>
         </div>
       </footer>

@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import Credit from '../Credit.jsx'
 import { Link } from 'react-router-dom'
 import Icon from '../Icon'
 import { useAuth } from '../auth'
@@ -115,6 +116,7 @@ export default function Settings() {
           </li>
         </ul>
       </section>
+      <Credit className="center" />
 
       {open === 'branches' && <BranchSheet onClose={() => setOpen(null)} />}
       {open === 'details' && (
