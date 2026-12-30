@@ -4,3 +4,11 @@ dist/
 .env.*
 *.log
 .DS_Store
+
+# Android packages and signing keys: never commit
+*.zip
+*.apk
+*.aab
+*.keystore
+*.jks
+signing-key-info.txt
